@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Photobooth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Photobooth</h1>
+
+    <div class="controls">
+      <label>
+        <input type="checkbox" id="bwToggle">
+        Black & White
+      </label>
+    </div>
+
+    <video id="video" autoplay playsinline></video>
+
+    <div id="countdown" class="countdown hidden"></div>
+
+    <button id="startBtn">START</button>
+
+    <canvas id="stripCanvas" width="400" height="1200" class="hidden"></canvas>
+
+    <div class="actions hidden" id="actions">
+      <a id="downloadBtn" download="photobooth.png">Save</a>
+      <button id="shareBtn">Share</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

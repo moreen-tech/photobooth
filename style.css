@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 16px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+video {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+video.bw {
+  filter: grayscale(100%);
+}
+
+.controls {
+  margin-bottom: 10px;
+}
+
+button, a {
+  display: inline-block;
+  margin: 8px;
+  padding: 12px 20px;
+  font-size: 16px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover, a:hover {
+  opacity: 0.9;
+}
+
+.countdown {
+  font-size: 64px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.hidden {
+  display: none;
+}
+
+canvas {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 10px;
+  background: white;
+}
+
+.actions {
+  margin-top: 10px;
+}
